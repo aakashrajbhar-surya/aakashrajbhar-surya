@@ -37,23 +37,42 @@ I work across the stack, from responsive React and Next.js interfaces to Node.js
 
 ### Tech stack
 
-<div align="center">
+<div align="left">
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=js,ts,python,java,rust&theme=dark" alt="JavaScript, TypeScript, Python, Java, Rust" />
+<img src="https://skillicons.dev/icons?i=js,ts,python,java,rust&theme=dark&perline=3" alt="JavaScript, TypeScript, Python, Java, Rust" />
+
+</td>
+<td width="50%" align="center" valign="top">
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=html,css,tailwind,react,nextjs,redux&theme=dark" alt="HTML, CSS, Tailwind CSS, React, Next.js, Redux" />
+<img src="https://skillicons.dev/icons?i=html,css,tailwind,react,nextjs,redux&theme=dark&perline=3" alt="HTML, CSS, Tailwind CSS, React, Next.js, Redux" />
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
 
 **Backend and data**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,prisma,mongodb,postgres,mysql&theme=dark" alt="Node.js, Express, Prisma, MongoDB, PostgreSQL, MySQL" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,prisma,mongodb,postgres,mysql&theme=dark&perline=3" alt="Node.js, Express, Prisma, MongoDB, PostgreSQL, MySQL" />
+
+</td>
+<td width="50%" align="center" valign="top">
 
 **Tools and cloud**
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,githubactions,aws,figma&theme=dark" alt="Git, GitHub, Docker, GitHub Actions, AWS, Figma" />
+<img src="https://skillicons.dev/icons?i=git,github,docker,githubactions,aws,figma&theme=dark&perline=3" alt="Git, GitHub, Docker, GitHub Actions, AWS, Figma" />
+
+</td>
+</tr>
+</table>
 
 <sub>Also: REST APIs, JWT, Strapi, Cloudinary, CI/CD, Web Vitals</sub>
 
@@ -63,6 +82,6 @@ I work across the stack, from responsive React and Next.js interfaces to Node.js
 
 ### Activity
 
-<div align="center">
+<div align="left">
   <img width="480" src="https://streak-stats.demolab.com/?user=aakashrajbhar-surya&hide_border=true&background=0D1117&stroke=30363D&ring=7AA2F7&fire=7AA2F7&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=7AA2F7&sideLabels=8B949E&dates=8B949E" alt="GitHub contribution streak" />
 </div>
