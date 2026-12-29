@@ -43,7 +43,7 @@ I work across the stack, from responsive React and Next.js interfaces to Node.js
 
 **Languages**
 <p>
-  <img src="https://skillicons.dev/icons?i=js,ts,python,java&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=js,ts,python,java,cs&theme=dark" />
 </p>
 
 </td>
@@ -51,7 +51,7 @@ I work across the stack, from responsive React and Next.js interfaces to Node.js
 
 **Web**
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,tailwind,react,nextjs,nodejs&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=html,css,tailwind,react,nextjs,nodejs,dotnet&theme=dark" />
 </p>
 
 </td>
@@ -61,7 +61,7 @@ I work across the stack, from responsive React and Next.js interfaces to Node.js
 
 **Database**
 <p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,redis&theme=dark" />
 </p>
 
 </td>
