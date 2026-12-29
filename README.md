@@ -37,51 +37,67 @@ I work across the stack, from responsive React and Next.js interfaces to Node.js
 
 ### Tech stack
 
-<div align="left">
-
 <table>
-<tr>
-<td width="50%" align="center" valign="top">
+  <tr>
+    <td width="50%" valign="top">
 
 **Languages**
-
-<img src="https://skillicons.dev/icons?i=js,ts,python,java,rust&theme=dark&perline=3" alt="JavaScript, TypeScript, Python, Java, Rust" />
-
-</td>
-<td width="50%" align="center" valign="top">
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=html,css,tailwind,react,nextjs,redux&theme=dark&perline=3" alt="HTML, CSS, Tailwind CSS, React, Next.js, Redux" />
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,python,java&theme=dark" />
+</p>
 
 </td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top">
+    <td width="50%" valign="top">
 
-**Backend and data**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,prisma,mongodb,postgres,mysql&theme=dark&perline=3" alt="Node.js, Express, Prisma, MongoDB, PostgreSQL, MySQL" />
-
-</td>
-<td width="50%" align="center" valign="top">
-
-**Tools and cloud**
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,githubactions,aws,figma&theme=dark&perline=3" alt="Git, GitHub, Docker, GitHub Actions, AWS, Figma" />
+**Web**
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,tailwind,react,nextjs,nodejs&theme=dark" />
+</p>
 
 </td>
-</tr>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+
+**Database**
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql&theme=dark" />
+</p>
+
+</td>
+    <td width="50%" valign="top">
+
+**Tools**
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,githubactions,aws,prisma,figma&theme=dark" />
+  &nbsp;<img src="https://img.shields.io/badge/Strapi-4945FF?style=for-the-badge&logo=strapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/CI%2FCD-00C6FF?style=for-the-badge&logoColor=white" />
+</p>
+
+</td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+
+**Others**
+<p>
+  <img src="https://skillicons.dev/icons?i=redux,express&theme=dark" />
+  &nbsp;<img src="https://img.shields.io/badge/REST%20APIs-0d1117?style=for-the-badge&logoColor=white&color=0072ff" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" />
+  <img src="https://img.shields.io/badge/Agile-0072ff?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Web%20Vitals-FF6C37?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</p>
+
+</td>
+  </tr>
 </table>
 
-<sub>Also: REST APIs, JWT, Strapi, Cloudinary, CI/CD, Web Vitals</sub>
-
-</div>
 
 ---
 
 ### Activity
 
 <div align="left">
-  <img width="480" src="https://streak-stats.demolab.com/?user=aakashrajbhar-surya&hide_border=true&background=0D1117&stroke=30363D&ring=7AA2F7&fire=7AA2F7&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=7AA2F7&sideLabels=8B949E&dates=8B949E" alt="GitHub contribution streak" />
+  <img width="100%" src="https://streak-stats.demolab.com/?user=aakashrajbhar-surya&hide_border=true&background=0D1117&stroke=30363D&ring=7AA2F7&fire=7AA2F7&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=7AA2F7&sideLabels=8B949E&dates=8B949E" alt="GitHub contribution streak" />
 </div>
